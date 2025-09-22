@@ -1,12 +1,12 @@
 import AboutUs from "@/component/AboutUs";
-import LandingPage from "@/Component/Landing";
+import Landing from "@/component/Landing";
 
 
 export default function Home() {
   return (
     <>
     
-        <LandingPage />
+        <Landing/>
         <AboutUs/>
     </>
   );
