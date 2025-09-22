@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function Navbar() {
   return (
-    <nav className="navbar navbar-expand-md shadow-sm py-1">
+    <nav className="navbar navbar-expand-md shadow-sm py-1 fixed-top">
       <div className="container">
         <img
           src="/logo.jpg"
@@ -15,7 +15,7 @@ export default function Navbar() {
           Portfolio
         </a>
         <button
-          className="navbar-toggler shadow-none"
+          className="navbar-toggler border-0 shadow-none"
           type="button"
           data-bs-toggle="collapse"
           data-bs-target="#main-nav"
@@ -23,7 +23,7 @@ export default function Navbar() {
           aria-expanded="false"
           aria-label="Toggle navigation"
         >
-          <span className="navbar-toggler-icon"></span>
+          <span className=" bi bi-list text-light"></span>
         </button>
 
         <div
@@ -31,6 +31,11 @@ export default function Navbar() {
           id="main-nav"
         >
           <ul className="navbar-nav">
+            <li className="nav-item">
+              <a href="/" className="nav-link fw-bold">
+                Home
+              </a>
+            </li>
             <li className="nav-item">
               <a href="/about" className="nav-link fw-bold">
                 About Us

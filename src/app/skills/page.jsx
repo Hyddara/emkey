@@ -1,6 +1,9 @@
-export default function Skills(){
+import Skills from "@/component/Skills";
+
+export default function SkillPage(){
     return(
         <>
+        <Skills/>
         </>
     )
 }
